@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./styel.css">
+</head>
+<body>
+<div class="admin-login-screen" id="adminLoginScreen">
+    <div class="admin-login-box">
+        <h1>Админ Панель</h1>
+        <p>Введите данные для входа в систему</p>
+        <form id="adminLoginForm">
+                <label for="adminUsername">Логин</label>
+                <input type="text" id="adminUsername" placeholder="Введите логин" required>
+                <span class="admin-error-message" id="usernameError">Неверный логин</span>
+            </div>
+            <div class="admin-form-group">
+                <label for="adminPassword">Пароль</label>
+                <input type="password" id="adminPassword" placeholder="Введите пароль" required>
+                <span class="admin-error-message" id="passwordAdminError">Неверный пароль</span>
+            </div>
+            <button type="submit" class="admin-btn">Войти</button>
+        </form>
+        <div class="admin-hint">
+            <strong>Hint:</strong><br> Login: <strong>mor_2314</strong><br> Parol: <strong>83r5^_</strong>
+        </div>
+    </div>
+</div>
+<div class="carts-box" id="cartsBox">
+    <h2>Carts</h2>
+    <div class="carts-list" id="cartsList"></div>
+</div>
+
+<script src="./index.js"></script>
+</body>
+</html>
