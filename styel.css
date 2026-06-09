@@ -18,6 +18,7 @@ body {
     align-items: center;
     justify-content: center;
     z-index: 9999;
+    flex-direction: column;
 }
 
 .admin-login-screen.hidden {

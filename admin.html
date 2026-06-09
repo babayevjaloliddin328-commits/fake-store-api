@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel</title>
+    <link rel="stylesheet" href="./admin.css">
+</head>
+<body>
+    <div class="admin">
+        <div class="sidebar">
+            <h2>Admin</h2>
+            <button onclick="showPage('dashboard')">Dashboard</button>
+            <button onclick="showPage('products')">Products</button>
+            <button onclick="showPage('carts')">Carts</button>
+            <button onclick="showPage('users')">Users</button>
+        </div>
+
+        <div class="content">
+            <div class="top">
+                <h1>Admin Panel</h1>
+                <p>Welcome to the Admin Panel</p>
+            </div>
+
+            <div class="page active" id="dashboard">
+                <h2>Dashboard</h2>
+                <div class="cards">
+                    <div class="card">
+                        <p>Products</p>
+                        <h3 id="productsCount">0</h3>
+                    </div>
+                    <div class="card">
+                        <p>Carts</p>
+                        <h3 id="cartsCount">0</h3>
+                    </div>
+                    <div class="card">
+                        <p>Users</p>
+                        <h3 id="usersCount">0</h3>
+                    </div>
+                </div>
+            </div>
+
+            <div class="page" id="products">
+                <h2>Products</h2>
+                <div id="productsBox" class="products"></div>
+            </div>
+
+            <div class="page" id="carts">
+                <h2>Carts</h2>
+                <div id="cartsBox" class="list"></div>
+            </div>
+
+            <div class="page" id="users">
+                <h2>Users</h2>
+                <div id="usersBox" class="list"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="./admin.js"></script>
+</body>
+</html>

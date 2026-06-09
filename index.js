@@ -24,6 +24,7 @@ function loginQilish() {
             if (malumot.token) {
                 alert("Login bo'ldi");
                 console.log(malumot.token);
+                window.location.href = "./admin.html";
                 document.getElementById("adminLoginScreen").classList.add("hidden");
                 cartlarniOlish();
             } else {
