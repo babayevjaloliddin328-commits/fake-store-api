@@ -121,6 +121,27 @@ body {
     border-radius: 8px;
 }
 
+.view {
+    margin-top: 10px;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    background: #2563eb;
+    color: white;
+    cursor: pointer;
+}
+
+.cart-products {
+    margin-top: 10px;
+}
+
+.cart-product {
+    background: #f1f5f9;
+    padding: 10px;
+    border-radius: 6px;
+    margin-top: 8px;
+}
+
 @media (max-width: 700px) {
     .admin {
         display: block;
